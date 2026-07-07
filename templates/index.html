@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ── Tùy chỉnh thông tin tại đây ─────────────────────────── -->
+  <title>Chúc Mừng Sinh Nhật Em yêu 💚</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <!-- Floating petals -->
+  <div class="petals" aria-hidden="true"></div>
+
+  <!-- Intro overlay -->
+  <div id="intro" class="intro">
+    <div class="intro-card">
+      <div class="intro-cake">🎂</div>
+      <p class="intro-text">Có một điều bất ngờ dành cho em...</p>
+      <button id="openBtn" class="btn-open">Mở quà nhé 💚</button>
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <main id="main" class="main hidden">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-decor hero-decor--left">🌿</div>
+      <div class="hero-decor hero-decor--right">🌸</div>
+      <div class="hero-badge">✨ 13 tháng 7 ✨</div>
+      <h1 class="hero-title">
+        <span class="hero-title-small">Chúc Mừng Sinh Nhật</span>
+        <span class="hero-title-name">Bấy Bì</span>
+      </h1>
+      <p class="hero-sub">Ngày đặc biệt nhất của em — ngày thiên thần xinh đẹp chào đời ✨</p>
+      <div class="hero-cake-wrap">
+        <div class="cake">
+          <div class="cake-layer cake-layer--3"></div>
+          <div class="cake-layer cake-layer--2"></div>
+          <div class="cake-layer cake-layer--1"></div>
+          <div class="candles">
+            <span class="candle"><span class="flame"></span></span>
+            <span class="candle"><span class="flame"></span></span>
+            <span class="candle"><span class="flame"></span></span>
+          </div>
+        </div>
+      </div>
+      <a href="#wishes" class="scroll-hint">↓</a>
+    </section>
+
+    <!-- Wishes -->
+    <section id="wishes" class="section wishes-section">
+      <div class="section-header">
+        <span class="section-icon">💌</span>
+        <h2>Lời Chúc Dành Cho Em</h2>
+        <p class="section-desc">Những điều anh muốn nói với em trong ngày đặc biệt này</p>
+      </div>
+      <div class="wishes-grid">
+        <div class="wish-card" style="--i: 0">
+          <div class="wish-number">1</div>
+          <p>Chúc em một tuổi mới tràn đầy nụ cười, hạnh phúc và những điều tốt đẹp nhất.</p>
+          <div class="wish-sparkle">✦</div>
+        </div>
+        <div class="wish-card" style="--i: 1">
+          <div class="wish-number">2</div>
+          <p>Cảm ơn em đã xuất hiện trong cuộc đời anh — mỗi ngày bên em đều là một món quà.</p>
+          <div class="wish-sparkle">✦</div>
+        </div>
+        <div class="wish-card" style="--i: 2">
+          <div class="wish-number">3</div>
+          <p>Mong em luôn khỏe mạnh, xinh đẹp và được yêu thương — nhất là từ anh, mãi mãi.</p>
+          <div class="wish-sparkle">✦</div>
+        </div>
+        <div class="wish-card" style="--i: 3">
+          <div class="wish-number">4</div>
+          <p>Dù sau này có bao nhiêu tuổi mới, anh vẫn sẽ là người đầu tiên chúc em sinh nhật vui vẻ.</p>
+          <div class="wish-sparkle">✦</div>
+        </div>
+        <div class="wish-card" style="--i: 4">
+          <div class="wish-number">5</div>
+          <p>Mong cho mọi mong ước của em điều thành công. Happy Birthday, em yêu! 💚</p>
+          <div class="wish-sparkle">✦</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo gallery -->
+    <section id="gallery" class="section gallery-section">
+      <div class="section-header">
+        <span class="section-icon">📸</span>
+        <h2>Khoảnh Khắc Xinh Đẹp Của Bấy Bì</h2>
+        <p class="section-desc">Những bức ảnh lưu giữ kỷ niệm đẹp nhất</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item" style="--i: 0">
+          <div class="gallery-frame">
+            <img src="{{ url_for('static', filename='images/Em_2.jpg') }}" alt="Khoảnh khắc đẹp nhất" loading="lazy" onerror="this.parentElement.classList.add('placeholder')" />
+            <div class="gallery-placeholder">
+              <span>🌿</span>
+              <p>Thêm ảnh vào<br><code>static/images/photo1.jpg</code></p>
+            </div>
+          </div>
+          <figcaption>🤭🤭🤭</figcaption>
+        </figure>
+        <figure class="gallery-item" style="--i: 1">
+          <div class="gallery-frame">
+            <img src="{{ url_for('static', filename='images/Em_1.jpg') }}" alt="Nụ cười của em" loading="lazy" onerror="this.parentElement.classList.add('placeholder')" />
+            <div class="gallery-placeholder">
+              <span>🌿</span>
+              <p>Thêm ảnh vào<br><code>static/images/photo2.jpg</code></p>
+            </div>
+          </div>
+          <figcaption>😘😘😘</figcaption>
+        </figure>
+        <figure class="gallery-item" style="--i: 2">
+          <div class="gallery-frame">
+            <img src="{{ url_for('static', filename='images/Em_3.jpg') }}" alt="Bên nhau mãi mãi" loading="lazy" onerror="this.parentElement.classList.add('placeholder')" />
+            <div class="gallery-placeholder">
+              <span>🌿</span>
+              <p>Thêm ảnh vào<br><code>static/images/photo3.jpg</code></p>
+            </div>
+          </div>
+          <figcaption>😍😍😍</figcaption>
+        </figure>
+        <figure class="gallery-item" style="--i: 3">
+          <div class="gallery-frame">
+            <img src="{{ url_for('static', filename='images/Em_4.jpg') }}" alt="Yêu em nhiều lắm" loading="lazy" onerror="this.parentElement.classList.add('placeholder')" />
+            <div class="gallery-placeholder">
+              <span>🌿</span>
+              <p>Thêm ảnh vào<br><code>static/images/photo4.jpg</code></p>
+            </div>
+          </div>
+          <figcaption>💖💖💖</figcaption>
+        </figure>
+        <figure class="gallery-item" style="--i: 4">
+          <div class="gallery-frame">
+            <img src="{{ url_for('static', filename='images/Em_5.jpg') }}" alt="Hạnh phúc của anh" loading="lazy" onerror="this.parentElement.classList.add('placeholder')" />
+            <div class="gallery-placeholder">
+              <span>🌿</span>
+              <p>Thêm ảnh vào<br><code>static/images/photo5.jpg</code></p>
+            </div>
+          </div>
+          <figcaption>😎😎😎</figcaption>
+        </figure>
+        <figure class="gallery-item" style="--i: 5">
+          <div class="gallery-frame">
+            <img src="{{ url_for('static', filename='images/Em_6.jpg') }}" alt="Mãi bên em" loading="lazy" onerror="this.parentElement.classList.add('placeholder')" />
+            <div class="gallery-placeholder">
+              <span>🌿</span>
+              <p>Thêm ảnh vào<br><code>static/images/photo6.jpg</code></p>
+            </div>
+          </div>
+          <figcaption>🥳🥳🥳</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Love letter -->
+    <section id="letter" class="section letter-section">
+      <div class="section-header">
+        <span class="section-icon">💚</span>
+        <h2>Thư Gửi Em</h2>
+      </div>
+      <div class="letter-envelope">
+        <div class="letter-paper">
+          <div class="letter-seal">💚</div>
+          <div class="letter-content">
+            <p>Gửi em yêu dấu,</p>
+            <p>
+              Hôm nay là ngày em sinh ra — ngày mà anh rất biết ơn vì đã có em trong cuộc đời anh.
+            </p>
+            <p>
+              Anh chúc em tuổi mới thật nhiều niềm vui, thật nhiều tiếng cười,
+              và luôn có anh bên cạnh — hôm nay, ngày mai, và mãi về sau.
+            </p>
+            <p>Mãi yêu em,<br>Your Bấy Bì 💚</p>
+          </div>
+          <p class="letter-sign">— Anh</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-hearts">💚 🌸 💚 🌿 💚</div>
+      <p>Made with love for <strong>Bấy Bì</strong></p>
+      <p class="footer-sub">Happy Birthday! Mãi yêu em ✨</p>
+    </footer>
+  </main>
+
+  <!-- Confetti canvas -->
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
